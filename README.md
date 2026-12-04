@@ -44,7 +44,7 @@ Não há servidor para manter, projeto no Google Cloud, chave de API nem banco d
 - Pit scout.
 - Ranking, comparação de equipes e lista de partidas registradas.
 - Escala de scouting (`assignments`).
-- Editar e excluir partidas, e a senha de exclusão. Correções passam a ser feitas direto na planilha.
+- Editar e excluir partidas (e a senha de exclusão). Correções passam a ser feitas direto na planilha.
 - Exportar CSV/JSON (a planilha já é o arquivo).
 
 **Novo**
